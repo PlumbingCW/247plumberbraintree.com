@@ -30,6 +30,24 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="native-body-dispatch-spacing">
 main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header role="banner">
@@ -60,7 +78,8 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 <div class="pagehead has-hero"><img alt="New tank water heater with seismic straps on a raised base in a garage with shelving" class="hero-bg" decoding="async" fetchpriority="high" height="1067" src="/img/hero/water-heater-replacement.webp" width="1600"/><div class="wrap"><div><nav aria-label="Breadcrumb" class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / Water Heater Replacement</nav><div class="badge badge-alt">24/7 Emergency Line Open</div><h1>Emergency Water Heater Replacement in Braintree, MA</h1>
 <div class="service-hero-early-call"><a class="btn block" href="tel:16177520573">Call (617) 752-0573</a></div>
 <p class="service-hero-intake">When you call about replacing a heater, tell us what failed and whether the existing unit uses gas or electricity.</p><p>A leaking or dead water heater is a same-day problem. We help you stop the water, learn whether the tank can be saved, and set the new heater correctly.</p><div class="chips"><span class="chip">24/7 emergency line</span><span class="chip">Plumbing help by phone</span><span class="chip">Ask about availability when you call</span></div></div><div class="herocall"><div class="lbl">24/7 dispatch line</div><div class="num">(617) 752-0573</div><a class="btn block" href="tel:16177520573">Call Now</a></div></div></div>
-<main id="main-content"><section class="sec"><div class="wrap twocol"><article class="art"><span class="kick">Emergency Water Heater Replacement in Braintree, MA</span><p>If your water heater is leaking or has quit completely, you need an answer today, and our 24/7 line exists for that. Close the cold water valve above the tank, switch off the breaker or the gas control, and call (617) 752-0573 while the puddle is still small.</p><p>Water heater replacement in Braintree, MA means removing a failed tank or tankless unit and installing a new one that fits your fuel, venting, and hot water demand, with the permit handled the way Massachusetts requires. Below is how we decide a tank is finished, what the choices are, and what the job looks like.</p><div class="urgent-card"><div class="midcta" data-body-dispatch-native="true"><div><h3>Not sure it needs replacing?</h3><p>Describe where the water is coming from and the age on the data plate, and we will tell you straight whether a repair is worth it. Call (617) 752-0573.</p></div><a class="btn rose" href="tel:16177520573">Call (617) 752-0573</a></div>
+<main id="main-content"><section class="sec"><div class="wrap twocol"><article class="art"><span class="kick">Emergency Water Heater Replacement in Braintree, MA</span><p>If your water heater is leaking or has quit completely, you need an answer today, and our 24/7 line exists for that. Close the cold water valve above the tank, switch off the breaker or the gas control, and call (617) 752-0573 while the puddle is still small.</p><p data-dispatch-edge="end">Water heater replacement in Braintree, MA means removing a failed tank or tankless unit and installing a new one that fits your fuel, venting, and hot water demand, with the permit handled the way Massachusetts requires. Below is how we decide a tank is finished, what the choices are, and what the job looks like.</p><div class="midcta" data-body-dispatch-native="true" data-dispatch-tighten><div><h3>Not sure it needs replacing?</h3><p>Describe where the water is coming from and the age on the data plate, and we will tell you straight whether a repair is worth it. Call (617) 752-0573.</p></div><a class="btn rose" href="tel:16177520573">Call (617) 752-0573</a></div>
+<div class="urgent-card" data-dispatch-edge="start" data-dispatch-receive>
 <h2>Water pooling around the tank right now</h2><p>Find the cold water shutoff on the pipe entering the top of the heater. It is usually a lever or a round handle, and closing it stops the tank from refilling and feeding the leak.</p><p>Then cut the fuel. On an electric heater, switch off its breaker. On a gas heater, turn the control knob to off, and if you smell gas, leave the house and call your gas utility's emergency line or 911 before you call us.</p><ul><li>Do not drain a hot tank onto bare skin or a finished floor, because the water can scald<span class="tp">.</span></li><li>Move boxes, paint cans, and electronics out of the water's path<span class="tp">.</span></li><li>Leave the discharge pipe from the T&amp;P valve open and unblocked<span class="tp">.</span></li><li>Photograph the data plate on the tank so the plumber can read the model and age<span class="tp">.</span></li></ul></div>
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
 <h2 id="leadsmart-intake-brand-title">What is on the tank label?</h2>

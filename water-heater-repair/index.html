@@ -30,6 +30,24 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="native-body-dispatch-spacing">
 main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header role="banner">
@@ -60,7 +78,8 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 <div class="pagehead has-hero"><img alt="Plumber in a navy uniform working on a tank water heater and its piping" class="hero-bg" decoding="async" fetchpriority="high" height="800" src="/img/hero/water-heater-repair.webp" width="1200"/><div class="wrap"><div><nav aria-label="Breadcrumb" class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / Water Heater Repair</nav><div class="badge badge-alt">24/7 Emergency Line Open</div><h1>Emergency Water Heater Repair in Braintree, MA</h1>
 <div class="service-hero-early-call"><a class="btn block" href="tel:16177520573">Call (617) 752-0573</a></div>
 <p class="service-hero-intake">When you call, tell us what changed: no hot water, a leak, an error code or uneven temperature.</p><p>No hot water, a tank that weeps, or a heater that bangs all night. We find the failed part first, then tell you if repair or replacement makes sense.</p><div class="chips"><span class="chip">24/7 emergency line</span><span class="chip">Plumbing help by phone</span><span class="chip">Ask about availability when you call</span></div></div><div class="herocall"><div class="lbl">24/7 dispatch line</div><div class="num">(617) 752-0573</div><a class="btn block" href="tel:16177520573">Call Now</a></div></div></div>
-<main id="main-content"><section class="sec"><div class="wrap twocol"><article class="art"><span class="kick">Emergency Water Heater Repair in Braintree, MA</span><p>A water heater in trouble rarely waits for a convenient hour, so our 24/7 dispatch line covers the cold shower, the wet floor, and the smell of gas alike. If you see water, close the cold supply valve on top of the tank. If you smell gas, leave the building and call your gas utility's emergency line or 911 before you call us.</p><p>Water heater repair in Braintree, MA means diagnosing why a tank, gas, electric, or hybrid, has stopped heating, started leaking, or begun to make noise, then replacing the failed part when the tank is still worth keeping. The sections below show how each symptom is traced and where repair stops making sense.</p><div class="callout-card"><div class="midcta" data-body-dispatch-native="true"><div><h3>Heater down and the family needs a shower?</h3><p>Call (617) 752-0573 and describe the symptom. We book same-day visits when available and take after-hours calls.</p></div><a class="btn rose" href="tel:16177520573">Call (617) 752-0573</a></div>
+<main id="main-content"><section class="sec"><div class="wrap twocol"><article class="art"><span class="kick">Emergency Water Heater Repair in Braintree, MA</span><p>A water heater in trouble rarely waits for a convenient hour, so our 24/7 dispatch line covers the cold shower, the wet floor, and the smell of gas alike. If you see water, close the cold supply valve on top of the tank. If you smell gas, leave the building and call your gas utility's emergency line or 911 before you call us.</p><p data-dispatch-edge="end">Water heater repair in Braintree, MA means diagnosing why a tank, gas, electric, or hybrid, has stopped heating, started leaking, or begun to make noise, then replacing the failed part when the tank is still worth keeping. The sections below show how each symptom is traced and where repair stops making sense.</p><div class="midcta" data-body-dispatch-native="true" data-dispatch-tighten><div><h3>Heater down and the family needs a shower?</h3><p>Call (617) 752-0573 and describe the symptom. We book same-day visits when available and take after-hours calls.</p></div><a class="btn rose" href="tel:16177520573">Call (617) 752-0573</a></div>
+<div class="callout-card" data-dispatch-edge="start" data-dispatch-receive>
 <h2>While you wait for the plumber</h2><p>These steps limit damage and give the technician a head start. None of them requires tools.</p><ul class="icon-list"><li><span>Close the cold water valve on the pipe above the tank<span class="tp">.</span></span></li><li><span>Switch off the heater's breaker or turn the gas control to off<span class="tp">.</span></span></li><li><span>Keep the T&amp;P discharge pipe open and do not cap it<span class="tp">.</span></span></li><li><span>Dry the tank and look for the first drop to form<span class="tp">.</span></span></li><li><span>Note the model, age, and fuel from the data plate<span class="tp">.</span></span></li><li><span>Clear stored items away from the heater and floor drain<span class="tp">.</span></span></li></ul></div>
 <section class="leadsmart-intake" id="leadsmart-intake-h0" aria-labelledby="leadsmart-intake-h0-title">
 <h2 id="leadsmart-intake-h0-title">Tank water heater symptoms and serviceable parts</h2>

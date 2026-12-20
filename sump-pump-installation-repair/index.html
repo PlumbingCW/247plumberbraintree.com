@@ -30,6 +30,24 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="native-body-dispatch-spacing">
 main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header role="banner">
@@ -60,7 +78,8 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 <div class="pagehead has-hero"><img alt="Submersible sump pump with a discharge pipe in a lined basement sump pit" class="hero-bg" decoding="async" fetchpriority="high" height="900" src="/img/hero/sump-pump-installation-repair.webp" width="1600"/><div class="wrap"><div><nav aria-label="Breadcrumb" class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / Sump Pump Repair</nav><div class="badge badge-alt">24/7 Emergency Line Open</div><h1>Emergency Sump Pump Repair in Braintree, MA</h1>
 <div class="service-hero-early-call"><a class="btn block" href="tel:16177520573">Call (617) 752-0573</a></div>
 <p class="service-hero-intake">When you call, tell us whether the sump pump won’t start, won’t stop, or needs replacing.</p><p>A sump pump that stops during a storm leaves a basement minutes from flooding. We restore the pump, fix the discharge, and add a backup so the next storm is not a gamble.</p><div class="chips"><span class="chip">24/7 emergency line</span><span class="chip">Plumbing help by phone</span><span class="chip">Ask about availability when you call</span></div></div><div class="herocall"><div class="lbl">24/7 dispatch line</div><div class="num">(617) 752-0573</div><a class="btn block" href="tel:16177520573">Call Now</a></div></div></div>
-<main id="main-content"><section class="sec"><div class="wrap twocol"><article class="art"><span class="kick">Emergency Sump Pump Installation and Repair in Braintree, MA</span><p>If your sump pit is filling and the pump is silent, call our 24/7 line now and start bailing or wet-vacuuming the pit while you wait. Check that the pump is plugged in and the breaker or GFCI outlet has not tripped, because that is the quickest fix on a storm night.</p><p>Sump pump installation and repair in Braintree, MA covers the pump that clears groundwater from beneath your basement floor, its float switch and check valve, the discharge line outside, and the battery backup that keeps it running when power fails. The sections below explain what fails, how it gets fixed, and where the water has to go.</p><div class="urgent-card"><div class="midcta" data-body-dispatch-native="true"><div><h3>Pump quiet and the pit rising?</h3><p>Call (617) 752-0573. We answer overnight and book same-day visits when available.</p></div><a class="btn rose" href="tel:16177520573">Call (617) 752-0573</a></div>
+<main id="main-content"><section class="sec"><div class="wrap twocol"><article class="art"><span class="kick">Emergency Sump Pump Installation and Repair in Braintree, MA</span><p>If your sump pit is filling and the pump is silent, call our 24/7 line now and start bailing or wet-vacuuming the pit while you wait. Check that the pump is plugged in and the breaker or GFCI outlet has not tripped, because that is the quickest fix on a storm night.</p><p data-dispatch-edge="end">Sump pump installation and repair in Braintree, MA covers the pump that clears groundwater from beneath your basement floor, its float switch and check valve, the discharge line outside, and the battery backup that keeps it running when power fails. The sections below explain what fails, how it gets fixed, and where the water has to go.</p><div class="midcta" data-body-dispatch-native="true" data-dispatch-tighten><div><h3>Pump quiet and the pit rising?</h3><p>Call (617) 752-0573. We answer overnight and book same-day visits when available.</p></div><a class="btn rose" href="tel:16177520573">Call (617) 752-0573</a></div>
+<div class="urgent-card" data-dispatch-edge="start" data-dispatch-receive>
 <h2>The pit is full and the pump will not run</h2><p>Unplug the pump before you reach into the pit, then plug it directly into a different outlet to rule out a dead GFCI. Lift the float by hand. If the pump starts, the float switch is stuck or tangled, and if it hums without moving water, the impeller may be jammed or the check valve stuck shut.</p><p>Keep electronics and stored items off the floor and shut off power to any outlet near standing water. Never wade into water that could touch a live circuit.</p><ul><li>Run a wet vacuum or bucket to hold the pit level while help comes<span class="tp">.</span></li><li>Do not pour pit water down a floor drain connected to the sewer<span class="tp">.</span></li><li>Open the outdoor discharge end to see whether it is frozen or blocked<span class="tp">.</span></li><li>Note whether the power is out, which changes the plan<span class="tp">.</span></li></ul></div>
 <section class="leadsmart-intake" id="leadsmart-intake-p0" aria-labelledby="leadsmart-intake-p0-title">
 <h2 id="leadsmart-intake-p0-title">Sewage ejector repair, replacement or installation</h2>
